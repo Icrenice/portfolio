@@ -1,8 +1,12 @@
 export default function Hero() {
   return (
-    <section className="mx-auto flex min-h-[80vh] w-full max-w-7xl flex-col justify-center px-6 py-20 md:px-10">
+    <section className="mx-auto flex min-h-[80vh] w-full max-w-7xl flex-col justify-center px-6 py-12 sm:py-20 md:px-10">
       <p className="mb-6 text-sm font-medium uppercase tracking-[0.2em] text-zinc-500">
         Full Stack Developer
+      </p>
+
+      <p className="mb-6 max-w-2xl text-base font-medium text-zinc-300">
+        Based in the Netherlands, open to remote junior backend and full-stack opportunities worldwide.
       </p>
 
       <h1 className="max-w-5xl text-5xl font-semibold leading-[0.95] tracking-tight sm:text-6xl md:text-7xl lg:text-8xl">
@@ -17,6 +21,13 @@ export default function Hero() {
       </p>
 
       <div className="mt-10 flex flex-wrap items-center gap-4">
+        <a
+          href="/cv/eric-abrokwah-cv-en.pdf"
+          className="rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition hover:bg-zinc-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+        >
+          View CV
+        </a>
+
         <a
           href="#work"
           className="rounded-full bg-white px-6 py-3 text-sm font-medium text-black transition hover:bg-zinc-200"
