@@ -6,10 +6,7 @@ type ProjectCardProps = {
   index: number;
 };
 
-export default function ProjectCard({
-  project,
-  index,
-}: ProjectCardProps) {
+export default function ProjectCard({ project, index }: ProjectCardProps) {
   return (
     <article className="border-t border-zinc-800 py-14">
       <div className="mb-8 flex flex-col gap-4 md:flex-row md:items-start md:justify-between">
@@ -46,6 +43,7 @@ export default function ProjectCard({
             src={project.image}
             alt={project.title}
             fill
+            sizes="(min-width: 1280px) 645px, (min-width: 1024px) calc(55.56vw - 66.67px), (min-width: 768px) calc(100vw - 80px), calc(100vw - 48px)"
             className="object-contain p-10"
           />
         </div>

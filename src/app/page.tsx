@@ -14,7 +14,8 @@ export default function Home() {
 
       <section
         id="work"
-        className="mx-auto w-full max-w-7xl px-6 py-24 md:px-10">
+        className="mx-auto w-full max-w-7xl px-6 py-24 md:px-10"
+      >
         <div className="mb-16">
           <p className="text-sm uppercase tracking-[0.2em] text-zinc-500">
             Selected Work
@@ -24,18 +25,14 @@ export default function Home() {
             Systems and applications I&apos;ve built.
           </h2>
           <p className="mt-5 max-w-2xl text-zinc-400">
-            A selection of full stack applications, backend systems, and integration
-            projects from academic and professional work.
+            A selection of full stack applications, backend systems, and
+            integration projects from academic and professional work.
           </p>
         </div>
 
         <div>
           {projects.map((project, index) => (
-            <ProjectCard
-              key={project.title}
-              project={project}
-              index={index}
-            />
+            <ProjectCard key={project.title} project={project} index={index} />
           ))}
         </div>
       </section>
