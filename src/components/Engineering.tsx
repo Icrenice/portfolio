@@ -5,13 +5,7 @@ const groups = [
   },
   {
     title: "Languages",
-    items: [
-      "JavaScript / TypeScript",
-      "PHP",
-      "Python",
-      "C#",
-      "Java",
-    ],
+    items: ["JavaScript / TypeScript", "PHP", "Python", "C#", "Java"],
   },
   {
     title: "Infrastructure & Tools",
@@ -23,49 +17,39 @@ export default function Engineering() {
   return (
     <section
       id="engineering"
-      className="mx-auto w-full max-w-7xl px-6 py-24 md:px-10"
+      className="mx-auto w-full max-w-7xl scroll-mt-6 px-6 py-24 md:px-12 md:py-32"
     >
-      <div className="border-t border-zinc-800 pt-16">
-        <p className="text-sm uppercase tracking-[0.2em] text-zinc-500">
-          Engineering
-        </p>
-
-        <h2 className="mt-4 max-w-3xl text-4xl font-semibold tracking-tight md:text-5xl">
-          Technologies I work with.
-        </h2>
-
-        <p className="mt-6 max-w-2xl leading-relaxed text-zinc-400">
-          I work across application development, APIs, databases and deployment,
-          choosing technologies based on the needs of the system rather than a
-          single fixed stack.
-        </p>
-
-        <div className="mt-16 grid gap-12 md:grid-cols-3">
-          {groups.map((group) => (
-            <div key={group.title}>
-              <h3 className="border-b border-zinc-800 pb-4 text-sm font-medium uppercase tracking-[0.18em] text-zinc-500">
-                {group.title}
-              </h3>
-
-              <div className="mt-6 space-y-3">
-                {group.items.map((item) => (
-                  <p key={item} className="text-lg text-zinc-300">
-                    {item}
-                  </p>
-                ))}
-              </div>
-            </div>
-          ))}
+      <div className="grid gap-14 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20">
+        <div>
+          <p className="eyebrow">Skills</p>
+          <h2 className="mt-5 max-w-sm font-serif text-4xl leading-[1.12] tracking-tight md:text-[2.75rem]">
+            Technologies I <span className="italic text-accent">work with.</span>
+          </h2>
+          <p className="mt-6 max-w-md text-[0.95rem] leading-relaxed text-muted">
+            I work across application development, APIs, databases and
+            deployment, choosing technologies based on the needs of the system
+            rather than a single fixed stack.
+          </p>
         </div>
 
-        <div className="mt-16 rounded-2xl border border-zinc-800 bg-zinc-900/30 p-6">
-          <p className="text-xs uppercase tracking-[0.18em] text-zinc-600">
-            This portfolio
-          </p>
-
-          <p className="mt-3 text-zinc-300">
-            Next.js · TypeScript · Tailwind CSS · Docker · GitHub Actions
-          </p>
+        <div className="grid gap-10 sm:grid-cols-3">
+          {groups.map((group, index) => (
+            <div key={group.title}>
+              <p className="font-serif text-sm text-accent">
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <h3 className="mt-3 border-b border-stone pb-4 eyebrow">
+                {group.title}
+              </h3>
+              <ul className="mt-5 space-y-3">
+                {group.items.map((item) => (
+                  <li key={item} className="text-[0.95rem] text-ink">
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
         </div>
       </div>
     </section>
